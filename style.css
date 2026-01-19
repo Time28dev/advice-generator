@@ -1,0 +1,91 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Arial', sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: hsl(218, 23%, 16%);
+  padding: 1rem;
+}
+
+#main-container {
+  position: relative;
+  width: 100%;
+  max-width: 540px;
+  background-color: hsl(217, 19%, 24%);
+  border-radius: 15px;
+  padding: 3rem 2rem 4rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.advice {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.advice-id {
+  color: hsl(150, 100%, 66%);
+  font-size: 0.8rem;
+  letter-spacing: 3px;
+}
+
+.advice-text {
+  color: hsl(193, 38%, 86%);
+  font-size: 1.5rem;
+}
+
+#main-container img {
+  margin: 2rem 0;
+  max-width: 100%;
+}
+
+.dices {
+  position: absolute;
+  bottom: -28px;
+}
+
+.dice {
+  width: 56px;
+  height: 56px;
+  background-color: hsl(150, 100%, 66%);
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: box-shadow 0.3s ease;
+}
+
+.dice:hover {
+  box-shadow: 0 0 25px hsl(150, 100%, 66%);
+}
+
+.attribution {
+  margin-top: 3rem;
+  font-size: 0.75rem;
+  color: white;
+  text-align: center;
+}
+
+.attribution a {
+  color: hsl(150, 100%, 66%);
+  text-decoration: none;
+}
+
+/* 📱 Mobile */
+@media (max-width: 480px) {
+  .advice-text {
+    font-size: 1.2rem;
+  }
+}
